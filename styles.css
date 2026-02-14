@@ -1,0 +1,76 @@
+img{
+    display: block;
+    margin: auto;
+    width: 12%;
+    border-radius: 50%;
+    box-shadow: 4px 4px 4px 4px #748e96;
+}
+
+body{
+    background-color: #a9cad4;
+}
+
+h1{
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 2px 2px 4px #748e96;
+    font-family: "Playwrite CU Guides", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h2{
+    color: #2980b9;
+    margin: 20px;
+    text-align: center;
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h3{
+    color: #ffffff;
+    margin: 20px;
+    text-align: center;
+    font-family: "Playwrite CU Guides", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+p{
+    color: #34495e;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 20px;
+    text-align: center;
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+dl{
+    color: #2c3e50;
+    margin: 20px;
+    text-align: center;
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+dt{
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+}
+
+a{
+    color: #5c4898;
+    text-decoration: none;
+    text-align: center;
+}
